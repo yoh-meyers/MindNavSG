@@ -1,0 +1,9 @@
+# OSX
+.DS_Store
+
+# Python
+*.egg-info
+*.pyc
+__pycache__/
+.ruff_cache/
+.venv/

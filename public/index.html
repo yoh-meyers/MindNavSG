@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>MindNav SG — Community Support & Subsidy Navigator</title>
+    <meta name="description" content="Mind Nav SG — Navigating mental wellness, mental health resources, and support services in Singapore." />
+    <meta name="keywords" content="Mind Nav SG, MindNav SG, mental health Singapore, mental wellness SG, counselling Singapore, therapy resources, mind navigation" />
+
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="stylesheet" href="/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+
+
+  <body class="bg-slate-50 text-slate-900 antialiased selection:bg-teal-100">
+    <!-- Privacy Banner -->
+    <header class="bg-white border-b border-slate-200 sticky top-0 z-20">
+      <div class="max-w-3xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-lg bg-teal-600 text-white font-bold flex items-center justify-center text-sm shadow-sm">
+            M
+          </div>
+          <div>
+            <h1 class="font-bold text-base leading-tight text-slate-900">
+              MindNav SG
+            </h1>
+            <p
+              id="uiSubtitle"
+              class="text-xs text-slate-500"
+            >
+              Zero-PII Community Support Navigator
+            </p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <!-- Language Toggle -->
+            <select
+              id="langSelect"
+              aria-label="Language"
+              class="text-xs font-medium bg-slate-100 border border-slate-200 rounded-lg px-2.5 py-1.5 text-slate-700 focus:outline-none focus:ring-2 focus:ring-teal-500"
+            >
+              <option value="english">English</option>
+              <option value="mandarin">华文 (Mandarin)</option>
+              <option value="malay">Bahasa Melayu</option>
+              <option value="tamil">தமிழ் (Tamil)</option>
+            </select>
+        </div>
+
+        <div class="flex items-center gap-2">
+            <div class="social-links">
+              <!-- GitHub  -->
+              <a
+                href="https://github.com/yoh-meyers/MindNavSG"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GitHub Repository"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"></path>
+                </svg>
+              </a>
+              <!-- Telegram -->
+              <a
+                href="https://t.me/yoh_chef"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
+                </svg>
+                <span>Feedback</span>
+              </a>
+            </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-3xl mx-auto px-4 py-6 space-y-6">
+      <!-- Trust / Privacy Strip -->
+      <div class="bg-teal-50/80 border border-teal-200 rounded-xl px-4 py-3 flex items-start gap-3 text-xs text-teal-900">
+        <span class="text-base leading-none mt-0.5">🔒</span>
+        <div>
+          <span
+            id="uiPrivacy"
+            class="font-semibold"
+          >
+            100% Private &amp; Browser-Only
+          </span>
+        </div>
+      </div>
+
+
+      <!-- 4-Question Plain-English Triage Card -->
+      <section class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-5">
+        <div class="flex items-center justify-between">
+          <h2
+            id="uiFindHeading"
+            class="font-bold text-lg text-slate-900"
+          >
+            Find Support Near You
+          </h2>
+          <span
+            id="postalStatus"
+            class="text-xs font-medium text-slate-500"
+          ></span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 gap-4">
+          <!-- Q1: Support Need -->
+          <div>
+            <label
+              id="uiQ1Label"
+              for="needSelect" class="block text-xs font-semibold text-slate-700 mb-1.5"
+            >
+              1. What kind of support helps most right now?
+            </label>
+            <select
+              id="needSelect"
+              class="w-full text-sm bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-teal-500"
+            >
+              <option value="all">Show all support options</option>
+              <option value="someone_to_talk">Someone to talk to (non-clinical listening)</option>
+              <option value="stress_burnout">Practical life, debt, or burnout stress</option>
+              <option value="couple_family">Couple, marriage, or family tension</option>
+              <option value="clinical_gp">Subsidized neighbourhood GP assessment</option>
+            </select>
+          </div>
+
+          <!-- Q2: Residency / Subsidy Status -->
+          <div>
+            <label
+              id="uiQ2Label"
+              for="residencySelect" class="block text-xs font-semibold text-slate-700 mb-1.5"
+            >
+              2. Residency / Subsidy Status
+            </label>
+            <select
+              id="residencySelect"
+              class="w-full text-sm bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-teal-500"
+            >
+              <option value="citizen_pr">Singapore Citizen / PR (CHAS / MediSave)</option>
+              <option value="work_or_visit_pass">Work Pass / Dependant / Visit Pass</option>
+            </select>
+          </div>
+
+          <!-- Q3: Postal Code -->
+          <div>
+            <label
+              id="uiQ3Label"
+              for="postalInput" class="block text-xs font-semibold text-slate-700 mb-1.5"
+            >
+              3. Your 6-Digit Postal Code <span class="font-normal text-slate-400">(optional)</span>
+            </label>
+            <div class="relative">
+              <input
+                id="postalInput"
+                class="w-full text-sm bg-slate-50 border border-slate-300 rounded-xl px-3 py-2.5 focus:outline-none focus:ring-2 focus:ring-teal-500"
+                type="text"
+                inputmode="numeric"
+                maxlength="6"
+                placeholder="530401"
+              />
+              <button
+                id="clearPostal"
+                type="button"
+                class="hidden absolute right-2.5 top-2.5 text-xs text-slate-400 hover:text-slate-600"
+              >
+                Clear
+              </button>
+            </div>
+          </div>
+
+          <!-- Q4: Strictly Non-Hospital Toggle -->
+          <div class="flex flex-col justify-end">
+            <label class="flex items-start gap-3 p-3 rounded-xl border border-slate-200 bg-slate-50 cursor-pointer hover:bg-slate-100/70 transition">
+              <input id="nonHospitalToggle" type="checkbox" checked
+                class="mt-0.5 h-4 w-4 rounded text-teal-600 focus:ring-teal-500 border-slate-300" />
+              <div class="text-xs">
+                <span
+                  id="uiQ4Title"
+                  class="font-semibold text-slate-900 block"
+                >
+                  Strictly Non-Hospital / No IMH
+                </span>
+                <span
+                  id="uiQ4Sub"
+                  class="text-slate-500"
+                >
+                  Only show community, text &amp; neighbourhood options
+                </span>
+              </div>
+            </label>
+          </div>
+        </div>
+      </section>
+
+
+      <!-- List Of Mental Health Conditions & Personality Disorders -->
+      <section class="disorders bg-white rounded-2xl border border-slate-200 shadow-sm p-5 space-y-5">
+        <details class="section-wrapper">
+          <summary>Mental Health Conditions &amp; Personality Disorders Guide (Click to Expand)</summary>
+
+          <h2 class="font-bold text-lg text-slate-900">
+            Main Mental Health Conditions &amp; Treatments
+          </h2>
+          <details class="item">
+            <summary>Major Depressive Disorder (Mood Disorder)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Persistent sadness, hopelessness, and loss of interest in daily activities.</p>
+              <p><strong>Suggested Treatment:</strong> Antidepressant medications (such as SSRIs) combined with Cognitive Behavioral Therapy (CBT) or interpersonal therapy.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/depression" target="_blank" rel="noopener">NIMH Depression Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Bipolar Disorder (Mood Disorder)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Extreme shifts in mood, energy, and activity levels between depressive lows and manic highs.</p>
+              <p><strong>Suggested Treatment:</strong> Lifelong mood stabilizers or atypical antipsychotics alongside psychoeducation and psychotherapy.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/bipolar-disorder" target="_blank" rel="noopener">NIMH Bipolar Disorder Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Anxiety Disorders (GAD, Panic Disorder, Social Anxiety)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Chronic, excessive fear or worry that disrupts daily life.</p>
+              <p><strong>Suggested Treatment:</strong> Cognitive Behavioral Therapy (CBT), exposure therapy, and antidepressants or short-term anti-anxiety medications.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/anxiety-disorders" target="_blank" rel="noopener">NIMH Anxiety Disorders Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Post-Traumatic Stress Disorder / PTSD (Trauma-Related)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Flashbacks, nightmares, severe anxiety, and hypervigilance following a traumatic event.</p>
+              <p><strong>Suggested Treatment:</strong> Trauma-focused therapies (such as EMDR or Prolonged Exposure therapy) and SSRI medications.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd" target="_blank" rel="noopener">NIMH PTSD Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Obsessive-Compulsive Disorder / OCD</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Unwanted, intrusive thoughts (obsessions) that drive repetitive behaviors (compulsions) to relieve distress.</p>
+              <p><strong>Suggested Treatment:</strong> Exposure and Response Prevention (ERP) therapy and high-dose SSRIs.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd" target="_blank" rel="noopener">NIMH OCD Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Schizophrenia (Psychotic Disorder)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Severe disruptions in thought processes, perceptions, and reality testing, causing hallucinations and delusions.</p>
+              <p><strong>Suggested Treatment:</strong> Antipsychotic medications, Coordinated Specialty Care, and psychosocial support.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/schizophrenia" target="_blank" rel="noopener">NIMH Schizophrenia Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Attention-Deficit/Hyperactivity Disorder / ADHD (Neurodevelopmental)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Persistent patterns of inattention, hyperactivity, and impulsivity.</p>
+              <p><strong>Suggested Treatment:</strong> Stimulant or non-stimulant medications paired with behavioral therapy and organizational coaching.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd" target="_blank" rel="noopener">NIMH ADHD Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Autism Spectrum Disorder / ASD (Neurodevelopmental)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Differences in social communication, sensory processing, and restricted or repetitive behaviors.</p>
+              <p><strong>Suggested Treatment:</strong> Behavioral, speech, and occupational therapies tailored to support daily functioning and communication.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd" target="_blank" rel="noopener">NIMH Autism Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Eating Disorders (Anorexia, Bulimia, Binge-Eating)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Severe disturbances in eating habits and distress over body weight or shape.</p>
+              <p><strong>Suggested Treatment:</strong> Medical monitoring, nutritional rehabilitation, Family-Based Treatment (FBT), and CBT.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/eating-disorders" target="_blank" rel="noopener">NIMH Eating Disorders Guide</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Dissociative Disorders</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Disconnections between thoughts, memories, surroundings, and identity, typically rooted in severe trauma.</p>
+              <p><strong>Suggested Treatment:</strong> Long-term trauma-informed psychotherapy to safely process memories and integrate identity.</p>
+              <p><strong>Resource:</strong> <a href="https://www.mayoclinic.org/diseases-conditions/dissociative-disorders/diagnosis-treatment/drc-20355221" target="_blank" rel="noopener">Mayo Clinic Dissociative Disorders Guide</a></p>
+            </div>
+          </details>
+
+          <h2 class="font-bold text-lg text-slate-900">
+            The 10 Personality Disorders &amp; Treatments
+          </h2>
+
+          <h3>Cluster A: Odd or Eccentric Behavior</h3>
+          <details class="item">
+            <summary>Paranoid Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Pervasive distrust and suspicion that others are exploiting or deceiving you.</p>
+              <p><strong>Suggested Treatment:</strong> Supportive psychotherapy focused on building trust and developing healthy coping skills.</p>
+              <p><strong>Resource:</strong> <a href="https://medlineplus.gov/ency/article/000938.htm" target="_blank" rel="noopener">MedlinePlus Paranoid Personality Disorder</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Schizoid Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Detachment from social relationships and a limited range of emotional expression.</p>
+              <p><strong>Suggested Treatment:</strong> Individual CBT or social skills training, though individuals rarely seek care unless experiencing depression.</p>
+              <p><strong>Resource:</strong> <a href="https://www.mayoclinic.org/diseases-conditions/schizoid-personality-disorder/diagnosis-treatment/drc-20354420" target="_blank" rel="noopener">Mayo Clinic Schizoid Personality Disorder</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Schizotypal Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Acute social discomfort, eccentric behavior, and distorted perceptions or "magical thinking".</p>
+              <p><strong>Suggested Treatment:</strong> CBT, supportive therapy, and occasionally low-dose antipsychotics for brief perceptual distortions.</p>
+              <p><strong>Resource:</strong> <a href="https://www.mayoclinic.org/diseases-conditions/schizotypal-personality-disorder/diagnosis-treatment/drc-20353924" target="_blank" rel="noopener">Mayo Clinic Schizotypal Personality Disorder</a></p>
+            </div>
+          </details>
+
+          <h3>Cluster B: Dramatic, Emotional, or Erratic Behavior</h3>
+          <details class="item">
+            <summary>Antisocial Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Disregard for others' rights, impulsivity, deceitfulness, and lack of remorse.</p>
+              <p><strong>Suggested Treatment:</strong> CBT and mentalization-based therapy to address anger, impulsivity, and substance misuse.</p>
+              <p><strong>Resource:</strong> <a href="https://www.mayoclinic.org/diseases-conditions/antisocial-personality-disorder/diagnosis-treatment/drc-20353934" target="_blank" rel="noopener">Mayo Clinic Antisocial Personality Disorder</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Borderline Personality Disorder (BPD)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Intense fear of abandonment, unstable relationships, identity shifts, and emotional dysregulation.</p>
+              <p><strong>Suggested Treatment:</strong> Dialectical Behavior Therapy (DBT) is the gold standard, teaching mindfulness, distress tolerance, and emotion regulation.</p>
+              <p><strong>Resource:</strong> <a href="https://www.nimh.nih.gov/health/topics/borderline-personality-disorder" target="_blank" rel="noopener">NIMH Borderline Personality Disorder</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Histrionic Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Excessive emotionality, theatrical behavior, and a constant need to be the center of attention.</p>
+              <p><strong>Suggested Treatment:</strong> Psychodynamic therapy or supportive psychotherapy to build self-esteem independent of external validation.</p>
+              <p><strong>Resource:</strong> <a href="https://medlineplus.gov/ency/article/001531.htm" target="_blank" rel="noopener">MedlinePlus Histrionic Personality Disorder</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Narcissistic Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Grandiosity, a constant need for admiration, and a lack of empathy for others.</p>
+              <p><strong>Suggested Treatment:</strong> Long-term psychotherapy (such as schema therapy or transference-focused therapy) to recognize how behaviors affect relationships.</p>
+              <p><strong>Resource:</strong> <a href="https://www.mayoclinic.org/diseases-conditions/narcissistic-personality-disorder/diagnosis-treatment/drc-20366690" target="_blank" rel="noopener">Mayo Clinic Narcissistic Personality Disorder</a></p>
+            </div>
+          </details>
+
+          <h3>Cluster C: Anxious or Fearful Behavior</h3>
+          <details class="item">
+            <summary>Avoidant Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Extreme shyness, feelings of inadequacy, and avoidance of social contact due to fear of rejection.</p>
+              <p><strong>Suggested Treatment:</strong> CBT, social skills training, and gradual exposure therapy to build social confidence.</p>
+              <p><strong>Resource:</strong> <a href="https://medlineplus.gov/ency/article/000940.htm" target="_blank" rel="noopener">MedlinePlus Avoidant Personality Disorder</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Dependent Personality Disorder</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Pervasive need to be taken care of, leading to submissive behavior and intense fear of separation.</p>
+              <p><strong>Suggested Treatment:</strong> Short-term focused CBT to foster autonomy, assertiveness, and independent decision-making.</p>
+              <p><strong>Resource:</strong> <a href="https://medlineplus.gov/ency/article/000941.htm" target="_blank" rel="noopener">MedlinePlus Dependent Personality Disorder</a></p>
+            </div>
+          </details>
+          <details class="item">
+            <summary>Obsessive-Compulsive Personality Disorder (OCPD)</summary>
+            <div class="content">
+              <p><strong>Overview:</strong> Rigid preoccupation with orderliness, perfectionism, and control (distinct from OCD, as it lacks true intrusive obsessions).</p>
+              <p><strong>Suggested Treatment:</strong> CBT and psychodynamic therapy to encourage psychological flexibility and reduce perfectionism.</p>
+              <p><strong>Resource:</strong> <a href="https://medlineplus.gov/ency/article/000942.htm" target="_blank" rel="noopener">MedlinePlus OCPD</a></p>
+            </div>
+          </details>
+        </details>
+
+        <footer class="disclaimer">
+          This is for informational purposes only. For medical advice or diagnosis, consult a professional.
+        </footer>
+      </section>
+
+
+      <!-- Results Header -->
+      <div class="flex items-center justify-between px-1">
+        <h3 id="resultsHeading" class="text-sm font-bold text-slate-700">
+          Loading verified services...
+        </h3>
+      </div>
+
+      <!-- Results List -->
+      <section id="resultsList" class="space-y-4"></section>
+
+      <!-- Immediate 24/7 Footer Note -->
+      <footer class="fixed bottom-0 inset-x-4 max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl px-4 pt-3 pb-2 text-xs text-slate-600 space-y-1.5 z-50">
+        <p
+          id="uiFooterTitle"
+          class="font-semibold text-slate-800"
+        >
+          Need someone to text right this minute? (Free, 24/7, Confidential)
+        </p>
+        <p>• <strong>SOS CareText (WhatsApp):</strong> <a href="https://wa.me" target="_blank" rel="noopener" class="text-teal-700 underline font-medium">9151 1767</a> or Call <a href="tel:1767" class="text-teal-700 underline font-medium">1767</a></p>
+        <p>• <strong>National Mindline (WhatsApp):</strong> <a href="https://wa.me" target="_blank" rel="noopener" class="text-teal-700 underline font-medium">6669 1771</a> or Call <a href="tel:1771" class="text-teal-700 underline font-medium">1771</a></p>
+      </footer>
+    </main>
+
+    <script src="./js/i18n.js"></script>
+    <script src="./js/results.js"></script>
+    <script src="./js/postalCode.js"></script>
+    <script src="./js/listeners.js"></script>
+  </body>
+</html>
